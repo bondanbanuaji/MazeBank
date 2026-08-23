@@ -1,61 +1,37 @@
 # MazeBank
 
-MazeBank is a desktop banking application developed collaboratively using Java and JavaFX. The application provides banking features such as account management, client authentication, deposits, transactions, and data persistence.
+MazeBank is a desktop banking application developed collaboratively using Java and JavaFX. The application provides features for account management, client authentication, deposits, transactions, and data persistence to a local database.
 
-## Technologies
+## Tech Stack
+Java · JavaFX · FXML · CSS · SQLite
 
-- Java
-- JavaFX
-- FXML
-- CSS
-- SQLite
+## Contributions by Heru Khoerudin
 
-## Heru Khoerudin's Contributions
+**JavaFX User Interface**
+- Built banking application UI components using JavaFX, including layouts with FXML, VBox, controls, and labels
+- Designed custom ListView and cell components to display client and transaction data, complete with custom cell factories and controllers
+- Applied CSS styling to JavaFX UI components
 
-I contributed to the development of the MazeBank desktop banking application, focusing on JavaFX user interface development, banking functionality, data persistence, and client account management.
+**Banking Features**
+- Implemented account types for Admin and Client users along with their property configurations
+- Developed the deposit feature in the Admin section
+- Built transaction components and models, including handling checking accounts with transaction limits
 
-### JavaFX User Interface
+**Data Persistence**
+- Implemented data connections and storage using SQLite
+- Built database-related model functions for account and client data
+- Handled the conversion of date values from the database to the `LocalDate` type
 
-- Developed graphical components for the banking application using JavaFX.
-- Designed and structured application layouts using FXML, VBox, controls, labels, and icons.
-- Implemented CSS styling for JavaFX UI components.
-- Customized ListView and cell components for displaying clients and transactions.
-- Created custom cell factories and transaction/client cell controllers.
-- Configured UI elements, icons, sizes, and transaction display components.
+**Authentication & Client Account Management**
+- Develop client login validation and credential verification
+- Implement login status handling and various client login scenarios
+- Add checking and savings account objects for clients
 
-### Banking Features
+**Code Structure & Error Handling**
+- Implemented observable value listeners using switch-case logic
+- Replaced string-based account types with enums to improve type safety
+- Organized model classes for transactions, accounts, and clients, and implemented the Singleton pattern in the application model
 
-- Implemented account types for Admin and Client users.
-- Configured account type properties and listeners.
-- Implemented deposit functionality in the Admin section.
-- Developed transaction-related components and transaction models.
-- Added transaction message properties and transaction display handling.
-- Implemented checking account functionality with transaction limits.
+---
 
-### Data Persistence
-
-- Implemented data persistence using SQLite.
-- Established database connectivity and database-related model functions.
-- Implemented account and client data persistence.
-- Added handling for converting persisted date values into `LocalDate`.
-
-### Client Account & Authentication
-
-- Implemented client data fields and account management.
-- Developed client login validation and credential evaluation.
-- Implemented client login status handling.
-- Added checking and savings account objects for client accounts.
-- Implemented database access for client authentication.
-- Added handling for different client login scenarios.
-
-### Code Structure & Error Handling
-
-- Implemented observable value listeners and corresponding switch-case logic.
-- Replaced string-based account types with enums to improve type safety and reduce invalid values.
-- Developed and organized model classes for transactions, accounts, and clients.
-- Implemented the Singleton pattern for the application model.
-- Added handling for empty data conditions and application errors.
-
-## Collaboration
-
-This project was developed collaboratively. Individual contributions can be reviewed through the repository's commit history.
+This project was developed collaboratively by a team. Individual contributions can be traced further through the repository’s commit history.
