@@ -1,6 +1,6 @@
 ## My Contributions
 
-**Contributor: Heru Khoerudin**
+**Contributor: Heru Khoerudin, Bondan Banuaji**
 
 I contributed to the development of the MazeBank desktop banking application, focusing on JavaFX user interface development, banking functionality, data persistence, and client account management.
 
